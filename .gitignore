@@ -1,0 +1,31 @@
+## Build output
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+## User and IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Local configuration and secrets
+LineStockMonitor/appsettings.json
+appsettings.json
+*.Development.json
+*.local.json
+
+## Generated screenshots and analysis artifacts
+line_chat_images_10days/
+debug_shots/
+screenshots/
+
+## Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+TestResults/
